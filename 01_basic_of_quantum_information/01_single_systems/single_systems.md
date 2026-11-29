@@ -429,9 +429,9 @@ Exemplo de cálculo de estado:
 
 $$|\psi\rangle = \frac{1+2i}{3}|0\rangle - \frac{2}{3}|1\rangle$$
 
-- Probabilidade de medir $0$: $\operatorname{Pr}(0) = \left|\frac{1+2i}{3}\right|^2 = \frac{1^2 + 2^2}{3^2} = \frac{5}{9}$
+- Probabilidade de medir $0$: $P(0) = \left|\frac{1+2i}{3}\right|^2 = \frac{1^2 + 2^2}{3^2} = \frac{5}{9}$
 
-- Probabilidade de medir $1$: $\operatorname{Pr}(1) = \left|-\frac{2}{3}\right|^2 = \frac{(-2/3)^2}{1} = \frac{4}{9}$
+- Probabilidade de medir $1$: $P(1) = \left|-\frac{2}{3}\right|^2 = \frac{(-2/3)^2}{1} = \frac{4}{9}$
 
 - A soma das probabilidades é $\frac{5}{9} + \frac{4}{9} = 1$, confirmando a norma unitária do vetor
 
