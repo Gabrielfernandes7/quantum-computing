@@ -362,7 +362,11 @@ Existem duas propriedades fundamentais:
 
 Um estado quântico precisa ser um vetor unitário segunda a norma euclidiana.
 
-**Norma euclidiana**
+**Vetores de estado quântico e a Norma euclidiana**
+
+Na computação quântica, o estado de um sistema é representado por um vetor coluna com entradas de números complexos.
+
+A notação de Dirac é a linguagem padrão utilizada para expressar esses vetores.
 
 Para um vetor complexto:
 
@@ -402,4 +406,43 @@ Na informação quântica existe o conceito de superposição. Um qubit pode ser
 
 $$
 |\psi\rangle = \alpha|0\rangle + \beta|1\rangle
+$$
+
+$|\psi\rangle = \frac{1+2i}{3}|0\rangle - \frac{2}{3}|1\rangle$ = $\begin{pmatrix} \frac{1+2i}{3} \\ -\frac{2}{3} \end{pmatrix}$
+
+$\langle\psi| = \begin{pmatrix} \frac{1-2i}{3} & -\frac{2}{3} \end{pmatrix}$
+
+> [!NOTE]
+> A informação: $$\langle\psi| = |\psi\rangle^\dagger$$
+> Denotamos, pois notação ket transposta é o bra.
+>
+
+**Medição padrão na base de probabilidades**
+
+Quando realizarmos uma medição na base padrão sobre um estado quântico:
+
+- Os resultados possíveis são os estados clássicos (0 e 1);
+- A probabilidade de resultado de cada estado clássico ser observado é o módulo ao quadrado da entrada do vetor de estado;
+- A medição muda o estado quântico: se o resultado clássico observado for a, o estado do sistema colapsa para |a>.
+
+Exemplo de cálculo de estado:
+
+$$|\psi\rangle = \frac{1+2i}{3}|0\rangle - \frac{2}{3}|1\rangle$$
+
+- Probabilidade de medir $0$: $\operatorname{Pr}(0) = \left|\frac{1+2i}{3}\right|^2 = \frac{1^2 + 2^2}{3^2} = \frac{5}{9}$
+
+- Probabilidade de medir $1$: $\operatorname{Pr}(1) = \left|-\frac{2}{3}\right|^2 = \frac{(-2/3)^2}{1} = \frac{4}{9}$
+
+- A soma das probabilidades é $\frac{5}{9} + \frac{4}{9} = 1$, confirmando a norma unitária do vetor
+
+$$
+\lvert + \rangle =
+\frac{1}{\sqrt{2}} \lvert 0 \rangle +
+\frac{1}{\sqrt{2}} \lvert 1 \rangle
+$$
+
+$$
+\lvert - \rangle =
+\frac{1}{\sqrt{2}} \lvert 0 \rangle -
+\frac{1}{\sqrt{2}} \lvert 1 \rangle
 $$
