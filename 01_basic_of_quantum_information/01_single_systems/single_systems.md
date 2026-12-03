@@ -422,7 +422,7 @@ $\langle\psi| = \begin{pmatrix} \frac{1-2i}{3} & -\frac{2}{3} \end{pmatrix}$
 Quando realizarmos uma medição na base padrão sobre um estado quântico:
 
 - Os resultados possíveis são os estados clássicos (0 e 1);
-- A probabilidade de resultado de cada estado clássico ser observado é o módulo ao quadrado da entrada do vetor de estado;
+- A probabilidade de resultado de cada estado clássico ser observado é o módulo ao quadrado da entrada do vetor de estado; (Regra de Born)
 - A medição muda o estado quântico: se o resultado clássico observado for a, o estado do sistema colapsa para |a>.
 
 Exemplo de cálculo de estado:
@@ -435,6 +435,11 @@ $$|\psi\rangle = \frac{1+2i}{3}|0\rangle - \frac{2}{3}|1\rangle$$
 
 - A soma das probabilidades é $\frac{5}{9} + \frac{4}{9} = 1$, confirmando a norma unitária do vetor
 
+> [!NOTE]
+> O que você precisa guardar:
+> $$\boxed{|a+bi|^2 = a^2+b^2}$$
+>
+
 $$
 \lvert + \rangle =
 \frac{1}{\sqrt{2}} \lvert 0 \rangle +
@@ -446,3 +451,37 @@ $$
 \frac{1}{\sqrt{2}} \lvert 0 \rangle -
 \frac{1}{\sqrt{2}} \lvert 1 \rangle
 $$
+
+## Operações unitários
+
+Operações unitárias
+
+$$
+\boxed{|\psi'\rangle=U|\psi\rangle}
+$$
+
+$|\psi\rangle$: estado original do qubit.
+
+$U$: matriz que representa a operação quântica.
+
+$|\psi'\rangle$: estado resultante.
+
+$$
+\boxed{UU^\dagger=U^\dagger U=I}
+$$
+
+---
+
+**Símbolo Significado**
+
+$U$	Matriz da operação quântica
+
+$U^\dagger$	Transposta conjugada de U
+
+$I$	Matriz identidade
+
+> [!NOTE]
+> A matriz identidade é como o número 1 na multiplicação, não altera o elemento sobre qual ele atua.
+>
+
+A operação unitária é uma transformação matemática que aplicada a um estado quântico para modificar suas aplitudes e fases, produzindo outro estado quântico válido sem alterar sua norma.
