@@ -20,11 +20,21 @@
 
 **Qubit**
 
-É a unidade básica de informação quântica, análogo ao bit clássico. Um qubit pode existir em uma superposição de estados, representados por vetores em um espaço vetorial complexo (Espaço de Hilbert).
-
 <p align="center">
   <img
     src="./docs/bit-vs-qubit.svg"
+    alt="Introdução à Computação Quântica"
+    width="90%"
+  />
+</p>
+
+É a unidade básica de informação quântica, análogo ao bit clássico. Um qubit pode existir em uma superposição de estados, representados por vetores em um espaço vetorial complexo (Espaço de Hilbert).
+
+**Superoposição quântica**
+
+<p align="center">
+  <img
+    src="./docs/gato-de-schrodinger.svg"
     alt="Introdução à Computação Quântica"
     width="90%"
   />

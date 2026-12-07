@@ -1,5 +1,13 @@
 # Sistemas quânticos individuais
 
+<p align="center">
+  <img
+    src="./assets/00-quantum-overview.svg"
+    alt="Introdução à Computação Quântica"
+    width="90%"
+  />
+</p>
+
 **Objetivo:** entender como representar, medir e transformar informações clássicas e quânticas utilizando vetores e matrizes.
 
 Se conseguirmos pensar em um problema e abstraí-lo, podemos resolvê-lo utilizando informação quântica.
@@ -14,6 +22,14 @@ A informação quântica pode ser abordada de duas formas principais:
 | **Aplicação e escopo** | Suficiente para compreender a maioria dos algoritmos quânticos. | Inclui a descrição simplificada e a informação clássica como casos especiais. |
 
 ## Informação clássica
+
+<p align="center">
+  <img
+    src="./assets/01-classical-information.svg"
+    alt="Introdução à Computação Quântica"
+    width="90%"
+  />
+</p>
 
 A informação clássica é representada por estados de um sistema físico e, quando existe incerteza sobre qual estado ele ocupa, por um vetor de probabilidades.
 
@@ -59,6 +75,14 @@ $$
 - A soma dos elementos é igual a 1.
 
 ## Notação de Dirac
+
+<p align="center">
+  <img
+    src="./assets/02-dirac-notation.svg"
+    alt="Introdução à Computação Quântica"
+    width="90%"
+  />
+</p>
 
 Também conhecida como notação bra-ket.
 
@@ -184,6 +208,14 @@ $$
 
 ## Operações determinísticas
 
+<p align="center">
+  <img
+    src="./assets/03-classical-operations.svg"
+    alt="Introdução à Computação Quântica"
+    width="90%"
+  />
+</p>
+
 É uma transformação em que o resultado é sempre determinado pelo estado inicial.
 
 $$
@@ -274,10 +306,7 @@ $$
 
 A regra geral apresentada é:
 
-$$
-M =
-|a\rangle\langle b|
-$$
+$$M =|a\rangle\langle b|$$
 
 Perceba que, se assumimos que a é linha e b é coluna, conseguimos saber exatamente onde encontrar o nosso 1 na matriz. Exemplo: se $|0\rangle\langle 1|$ temos algo como: $M01$, ou seja, na posição 01 da matriz encontramos o nosso 1.
 
@@ -419,6 +448,14 @@ $\langle\psi| = \begin{pmatrix} \frac{1-2i}{3} & -\frac{2}{3} \end{pmatrix}$
 
 **Medição padrão na base de probabilidades**
 
+<p align="center">
+  <img
+    src="./assets/04-quantum-states-measurement.svg"
+    alt="Introdução à Computação Quântica"
+    width="90%"
+  />
+</p>
+
 Quando realizarmos uma medição na base padrão sobre um estado quântico:
 
 - Os resultados possíveis são os estados clássicos (0 e 1);
@@ -453,6 +490,14 @@ $$
 $$
 
 ## Operações unitários
+
+<p align="center">
+  <img
+    src="./assets/05-unitary-operations.svg"
+    alt="Introdução à Computação Quântica"
+    width="90%"
+  />
+</p>
 
 Operações unitárias
 

@@ -1,0 +1,133 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Operações clássicas determinísticas e probabilísticas</title>
+  <desc id="desc">Ilustração de transformações clássicas por matrizes, incluindo bit flip, matriz estocástica e composição de operações.</desc>
+
+  <defs>
+    <style>
+      .t{font-family:Inter,'Segoe UI',Arial,sans-serif}
+      .math{font-family:'Cambria Math','Times New Roman',serif}
+      .cream{fill:#FFF3D6}.muted{fill:#A7B1B8}
+      .teal{fill:#4EC8B7}.gold{fill:#F6D36B}.coral{fill:#F3A6A6}
+      .card{fill:#141A20;stroke:#33434B;stroke-width:1.5}
+      .inner{fill:#10161B;stroke:#35434B;stroke-width:1.2}
+      .label{font-size:14px;font-weight:800;letter-spacing:2px}
+      .heading{font-size:25px;font-weight:750}
+      .body{font-size:17px}.small{font-size:14px}
+      .line{stroke:#35434B;stroke-width:1.2}
+    </style>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#253039" opacity=".35"/>
+    </pattern>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#4EC8B7"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#F6D36B"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="1100" fill="#0B0B0F"/>
+  <rect width="1600" height="1100" fill="url(#grid)"/>
+
+  <g class="t">
+    <text x="64" y="62" class="teal label">QUANTUM COMPUTING · FUNDAMENTOS CLÁSSICOS</text>
+    <text x="64" y="132" class="cream" font-size="55" font-weight="800">Operações <tspan class="gold">clássicas.</tspan></text>
+    <text x="66" y="178" class="muted" font-size="19">Transformações determinísticas, probabilísticas e sua representação matricial.</text>
+    <path d="M64 218H1536" class="line"/>
+  </g>
+
+  <!-- Deterministic operation -->
+  <g class="t">
+    <rect x="64" y="252" width="714" height="350" rx="22" class="card"/>
+    <text x="96" y="296" class="gold label">01 · OPERAÇÃO DETERMINÍSTICA</text>
+    <text x="96" y="336" class="cream heading">Bit flip: inverter o bit</text>
+    <text x="96" y="369" class="muted body">Cada estado de entrada possui um resultado definido.</text>
+
+    <g>
+      <rect x="104" y="409" width="135" height="76" rx="14" fill="#342C18" stroke="#F6D36B"/>
+      <text x="171" y="458" class="gold math" font-size="42" text-anchor="middle">0</text>
+      <path d="M254 447H372" stroke="#F6D36B" stroke-width="2.5" marker-end="url(#arrow-gold)"/>
+      <text x="313" y="428" class="muted small" text-anchor="middle">f</text>
+      <rect x="389" y="409" width="135" height="76" rx="14" fill="#15322F" stroke="#4EC8B7"/>
+      <text x="456" y="458" class="teal math" font-size="42" text-anchor="middle">1</text>
+
+      <rect x="104" y="505" width="135" height="60" rx="12" class="inner"/>
+      <text x="171" y="544" class="cream math" font-size="34" text-anchor="middle">1</text>
+      <path d="M254 535H372" stroke="#F6D36B" stroke-width="2" marker-end="url(#arrow-gold)"/>
+      <rect x="389" y="505" width="135" height="60" rx="12" class="inner"/>
+      <text x="456" y="544" class="cream math" font-size="34" text-anchor="middle">0</text>
+    </g>
+
+    <text x="556" y="429" class="muted small">Função</text>
+    <text x="556" y="461" class="cream math" font-size="23">f(0) = 1</text>
+    <text x="556" y="496" class="cream math" font-size="23">f(1) = 0</text>
+    <text x="556" y="545" class="teal small">Resultado previsível</text>
+  </g>
+
+  <!-- Flip matrix -->
+  <g class="t">
+    <rect x="820" y="252" width="716" height="350" rx="22" class="card"/>
+    <text x="852" y="296" class="teal label">02 · REPRESENTAÇÃO MATRICIAL</text>
+    <text x="852" y="336" class="cream heading">A matriz do bit flip</text>
+
+    <rect x="852" y="371" width="652" height="145" rx="16" class="inner"/>
+    <text x="886" y="453" class="cream math" font-size="31">M =</text>
+    <path d="M1006 397H992V491H1006M1163 397H1177V491H1163" fill="none" stroke="#FFF3D6" stroke-width="2.2"/>
+    <g class="math" font-size="31" text-anchor="middle">
+      <text x="1047" y="438" class="cream">0</text>
+      <text x="1120" y="438" class="teal">1</text>
+      <text x="1047" y="478" class="teal">1</text>
+      <text x="1120" y="478" class="cream">0</text>
+    </g>
+    <text x="1221" y="434" class="muted small">Aplicação</text>
+    <text x="1221" y="472" class="teal math" font-size="26">v′ = Mv</text>
+
+    <text x="852" y="555" class="cream body">Exemplo com o estado zero:</text>
+    <text x="852" y="584" class="gold math" font-size="22">M|0⟩ = |1⟩</text>
+    <text x="1125" y="584" class="muted small">A matriz transforma o vetor de estado.</text>
+  </g>
+
+  <!-- General deterministic matrix -->
+  <g class="t">
+    <rect x="64" y="640" width="714" height="190" rx="22" class="card"/>
+    <text x="96" y="684" class="gold label">03 · REGRA GERAL</text>
+    <text x="96" y="724" class="cream heading">Construção da matriz</text>
+    <text x="96" y="772" class="gold math" font-size="28">M = Σᵦ∈Σ |f(b)⟩⟨b|</text>
+    <text x="96" y="807" class="muted small">Cada termo associa o estado de entrada b ao resultado f(b).</text>
+
+    <rect x="820" y="640" width="716" height="190" rx="22" class="card"/>
+    <text x="852" y="684" class="teal label">PROPRIEDADE IMPORTANTE</text>
+    <text x="852" y="724" class="cream heading">Aplicar a transformação</text>
+    <rect x="852" y="744" width="652" height="60" rx="13" fill="#15322F" stroke="#4EC8B7"/>
+    <text x="1178" y="784" class="teal math" font-size="31" text-anchor="middle">M|a⟩ = |f(a)⟩</text>
+  </g>
+
+  <!-- Probabilistic operation -->
+  <g class="t">
+    <rect x="64" y="866" width="890" height="174" rx="22" class="card"/>
+    <text x="96" y="908" class="gold label">04 · OPERAÇÃO PROBABILÍSTICA</text>
+    <text x="96" y="946" class="cream heading">A operação pode ter mais de um resultado</text>
+    <text x="96" y="978" class="muted body">Para entrada 0: mantém 0. Para entrada 1: pode resultar em 0 ou 1.</text>
+    <text x="96" y="1014" class="gold math" font-size="24">M = [ 1    1/2 ; 0    1/2 ]</text>
+    <text x="560" y="1014" class="muted small">Matriz estocástica por colunas</text>
+
+    <rect x="986" y="866" width="550" height="174" rx="22" class="card"/>
+    <text x="1018" y="908" class="teal label">MATRIZ ESTOCÁSTICA</text>
+    <circle cx="1032" cy="950" r="6" fill="#4EC8B7"/>
+    <text x="1052" y="956" class="cream body">Entradas não negativas.</text>
+    <circle cx="1032" cy="991" r="6" fill="#F6D36B"/>
+    <text x="1052" y="997" class="cream body">Cada coluna soma 1.</text>
+    <text x="1018" y="1024" class="muted small">Cada coluna descreve os resultados de uma entrada.</text>
+  </g>
+
+  <!-- Composition strip -->
+  <g class="t">
+    <rect x="64" y="1058" width="1472" height="1" fill="#35434B"/>
+  </g>
+  <g class="t">
+    <text x="64" y="1080" class="muted small">COMPOSIÇÃO: M₁ É APLICADA PRIMEIRO.</text>
+    <text x="790" y="1080" class="teal math" font-size="20" text-anchor="middle">v′ = Mₙ ⋯ M₂ M₁v</text>
+    <text x="1536" y="1080" class="coral small" text-anchor="end">EM GERAL: M₂M₁ ≠ M₁M₂</text>
+  </g>
+</svg>
