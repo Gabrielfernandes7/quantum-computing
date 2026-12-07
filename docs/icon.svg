@@ -1,0 +1,204 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1200 420"
+     width="1200"
+     height="420"
+     fill="none"
+     role="img"
+     aria-labelledby="cat-title">
+
+  <title id="cat-title">Quantum Computing — Gato mascote</title>
+
+  <defs>
+    <linearGradient id="catGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF3D6"/>
+      <stop offset="1" stop-color="#F6D36B"/>
+    </linearGradient>
+
+    <linearGradient id="catTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4EC8B7"/>
+      <stop offset="1" stop-color="#2C6B6A"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Órbitas decorativas -->
+  <g stroke-width="2" fill="none">
+    <ellipse cx="600" cy="210" rx="340" ry="115"
+             stroke="#4EC8B7" opacity=".65"
+             transform="rotate(-17 600 210)"/>
+
+    <ellipse cx="600" cy="210" rx="340" ry="115"
+             stroke="#F6D36B" opacity=".5"
+             transform="rotate(35 600 210)"/>
+
+    <ellipse cx="600" cy="210" rx="275" ry="165"
+             stroke="#4EC8B7" opacity=".22"
+             stroke-dasharray="4 12"/>
+  </g>
+
+  <!-- Partículas -->
+  <g>
+    <circle cx="290" cy="145" r="6" fill="#F6D36B" filter="url(#softGlow)"/>
+    <circle cx="895" cy="100" r="5" fill="#4EC8B7" filter="url(#softGlow)"/>
+    <circle cx="850" cy="335" r="4" fill="#F6D36B"/>
+    <circle cx="350" cy="320" r="4" fill="#4EC8B7"/>
+    <path d="M950 175 L957 192 L974 199 L957 206 L950 223 L943 206 L926 199 L943 192Z"
+          fill="#F6D36B"/>
+    <path d="M260 265 L265 277 L277 282 L265 287 L260 299 L255 287 L243 282 L255 277Z"
+          fill="#4EC8B7"/>
+  </g>
+
+  <!-- Silhueta orbital secundária -->
+  <g transform="translate(565 0)" opacity=".8">
+    <path d="M-115 168 L-137 65 L-60 119
+             Q0 93 62 119 L137 65 L117 177
+             Q160 265 83 331
+             Q0 378 -82 331 Q-160 265 -115 168Z"
+          fill="#2C6B6A"
+          stroke="#4EC8B7"
+          stroke-width="3"/>
+  </g>
+
+  <!-- Cauda -->
+  <path d="M676 330
+           C825 390 894 285 828 245
+           C780 216 738 266 778 292
+           C805 310 835 283 812 264"
+        stroke="#0B0B0F"
+        stroke-width="43"
+        stroke-linecap="round"/>
+
+  <path d="M676 330
+           C825 390 894 285 828 245
+           C780 216 738 266 778 292
+           C805 310 835 283 812 264"
+        stroke="#F6D36B"
+        stroke-width="2.5"
+        stroke-linecap="round"/>
+
+  <!-- Corpo -->
+  <path d="M482 347
+           Q455 285 495 229
+           Q533 185 600 188
+           Q670 185 710 239
+           Q748 292 718 357
+           Q600 408 482 347Z"
+        fill="#0B0B0F"
+        stroke="#F6D36B"
+        stroke-width="3"/>
+
+  <!-- Orelhas -->
+  <path d="M478 172 L460 57 L555 119Z"
+        fill="#0B0B0F"
+        stroke="#F6D36B"
+        stroke-width="4"
+        stroke-linejoin="round"/>
+
+  <path d="M645 119 L740 57 L722 177Z"
+        fill="#0B0B0F"
+        stroke="#F6D36B"
+        stroke-width="4"
+        stroke-linejoin="round"/>
+
+  <path d="M487 139 L477 81 L534 120Z" fill="#F3A6A6"/>
+  <path d="M667 120 L724 81 L714 145Z" fill="#F3A6A6"/>
+
+  <!-- Cabeça -->
+  <path d="M474 175
+           Q458 103 528 94
+           Q600 65 672 99
+           Q743 126 727 207
+           Q714 291 600 295
+           Q485 291 474 207Z"
+        fill="#0B0B0F"
+        stroke="#F6D36B"
+        stroke-width="3.5"/>
+
+  <!-- Bochechas -->
+  <ellipse cx="520" cy="226" rx="24" ry="13"
+           fill="#2C6B6A" opacity=".35"/>
+  <ellipse cx="680" cy="226" rx="24" ry="13"
+           fill="#2C6B6A" opacity=".35"/>
+
+  <!-- Olhos fechados -->
+  <path d="M519 195 Q545 220 571 195"
+        stroke="#F6D36B"
+        stroke-width="5"
+        stroke-linecap="round"/>
+
+  <path d="M629 195 Q655 220 681 195"
+        stroke="#F6D36B"
+        stroke-width="5"
+        stroke-linecap="round"/>
+
+  <!-- Focinho -->
+  <path d="M590 226 L610 226 L600 237Z"
+        fill="#F3A6A6"/>
+
+  <path d="M600 237 Q583 253 569 239
+           M600 237 Q617 253 631 239"
+        stroke="#FFF3D6"
+        stroke-width="3"
+        stroke-linecap="round"/>
+
+  <!-- Bigodes -->
+  <g stroke="#F6D36B" stroke-width="2"
+     stroke-linecap="round">
+    <path d="M493 224 L445 211"/>
+    <path d="M493 240 L442 242"/>
+    <path d="M707 224 L755 211"/>
+    <path d="M707 240 L758 242"/>
+  </g>
+
+  <!-- Patas -->
+  <path d="M520 339
+           Q495 304 525 291
+           Q555 282 572 326"
+        fill="#0B0B0F"
+        stroke="#F6D36B"
+        stroke-width="3"/>
+
+  <path d="M628 326
+           Q645 282 675 291
+           Q705 304 680 339"
+        fill="#0B0B0F"
+        stroke="#F6D36B"
+        stroke-width="3"/>
+
+  <!-- Esfera quântica -->
+  <circle cx="600" cy="354" r="69"
+          fill="#2C6B6A"
+          fill-opacity=".9"
+          stroke="#F6D36B"
+          stroke-width="3"/>
+
+  <ellipse cx="600" cy="354" rx="68" ry="21"
+           stroke="#FFF3D6"
+           stroke-width="1.5"
+           opacity=".8"/>
+
+  <path d="M600 285 V423"
+        stroke="#FFF3D6"
+        stroke-width="1.5"
+        stroke-dasharray="4 6"
+        opacity=".65"/>
+
+  <path d="M600 354 L635 313"
+        stroke="#FFF3D6"
+        stroke-width="2.5"
+        stroke-linecap="round"/>
+
+  <path d="M635 313 L622 318 L639 300 L645 316Z"
+        fill="#FFF3D6"/>
+
+  <circle cx="600" cy="354" r="4" fill="#F6D36B"/>
+
+</svg>

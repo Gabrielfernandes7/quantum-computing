@@ -1,0 +1,62 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520">
+  <defs>
+    <style>
+      .cream{fill:#FFF3D6}.teal{fill:#4EC8B7}.gold{fill:#F6D36B}.coral{fill:#F3A6A6}
+      .muted{fill:#9CAEA8}.line{fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .panel{fill:#12191B;stroke:#344440;stroke-width:1.5}
+      .hand{font-family:'Trebuchet MS',sans-serif}
+    </style>
+  </defs>
+  <rect width="1000" height="520" rx="24" fill="#0B0B0F"/>
+
+  <!-- Classical side -->
+  <rect x="55" y="55" width="405" height="390" rx="20" class="panel"/>
+  <text x="90" y="105" class="hand cream" font-size="23" font-weight="bold">BIT CLÁSSICO</text>
+  <text x="90" y="132" class="hand muted" font-size="15">Dois valores possíveis</text>
+
+  <g transform="translate(165 245)">
+    <rect x="-60" y="-60" width="120" height="120" rx="18" fill="#202A2B" stroke="#F6D36B" stroke-width="2"/>
+    <text x="0" y="17" text-anchor="middle" class="hand gold" font-size="62" font-weight="bold">0</text>
+    <text x="0" y="95" text-anchor="middle" class="hand muted" font-size="14">ou</text>
+  </g>
+  <g transform="translate(350 245)">
+    <rect x="-60" y="-60" width="120" height="120" rx="18" fill="#202A2B" stroke="#F6D36B" stroke-width="2"/>
+    <text x="0" y="17" text-anchor="middle" class="hand gold" font-size="62" font-weight="bold">1</text>
+  </g>
+  <text x="257" y="370" text-anchor="middle" class="hand cream" font-size="17">0 ou 1 em cada instante</text>
+  <text x="257" y="397" text-anchor="middle" class="hand muted" font-size="14">Informação binária</text>
+
+  <!-- Transition -->
+  <g transform="translate(500 245)">
+    <path d="M-25 0 H25" class="line" stroke="#4EC8B7" stroke-width="3"/>
+    <path d="M13 -12 L27 0 L13 12" class="line" stroke="#4EC8B7" stroke-width="3"/>
+    <circle cx="0" cy="-42" r="4" fill="#F6D36B"/>
+    <circle cx="0" cy="42" r="4" fill="#F6D36B"/>
+  </g>
+
+  <!-- Quantum side -->
+  <rect x="540" y="55" width="405" height="390" rx="20" class="panel"/>
+  <text x="575" y="105" class="hand cream" font-size="23" font-weight="bold">QUBIT</text>
+  <text x="575" y="132" class="hand muted" font-size="15">Combinação de estados de base</text>
+
+  <!-- Superposition illustration -->
+  <g transform="translate(742 247)">
+    <circle r="92" fill="#101719" stroke="#344440" stroke-width="1.5"/>
+    <ellipse rx="75" ry="30" class="line" stroke="#4EC8B7" stroke-width="1.5" opacity=".7"/>
+    <ellipse rx="30" ry="75" class="line" stroke="#4EC8B7" stroke-width="1.5" opacity=".7"/>
+    <circle r="70" class="line" stroke="#F6D36B" stroke-width="1.5"/>
+    <path d="M0 -70 V70 M-70 0 H70" class="line" stroke="#52615D" stroke-width="1"/>
+    <path d="M0 0 L43 -40" class="line" stroke="#F6D36B" stroke-width="3"/>
+    <circle cx="43" cy="-40" r="7" fill="#F6D36B"/>
+    <text x="-8" y="-78" class="hand teal" font-size="15">|0⟩</text>
+    <text x="-8" y="91" class="hand coral" font-size="15">|1⟩</text>
+  </g>
+
+  <text x="742" y="370" text-anchor="middle" class="hand cream" font-size="17">α|0⟩ + β|1⟩</text>
+  <text x="742" y="397" text-anchor="middle" class="hand muted" font-size="14">Estado quântico</text>
+
+  <!-- Bottom note -->
+  <path d="M90 470 H910" stroke="#344440" stroke-width="1.5"/>
+  <text x="500" y="497" text-anchor="middle" class="hand muted" font-size="14">Um qubit não é simplesmente um bit que vale 0 e 1 ao mesmo tempo.</text>
+</svg>
