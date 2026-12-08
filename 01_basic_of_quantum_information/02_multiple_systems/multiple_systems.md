@@ -96,8 +96,6 @@ $$
 
 É essa operação que permite representar matematicamente sistemas com vários qubits.
 
-
-
 ## Depois do produto tensorial, os estados do produto:
 
 Aqui surge uma distinção fundamental.
@@ -120,9 +118,8 @@ $$
 $$
 
 Pode ser separado em:
-$$
-|\psi\rangle=|+\rangle\otimes|+\rangle
-$$
+
+$$|\psi\rangle=|+\rangle\otimes|+\rangle$$
 
 Isso significa que o estado conjunto pode ser descrito a partir dos estados individuais.
 
