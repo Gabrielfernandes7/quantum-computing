@@ -268,5 +268,115 @@ $$
 > [!TIP]
 > Estado emaranhado: nào pode ser separado em estados individuais
 
-> [!INFO]
+> [!TIP]
 > O emaranhamento é uma propriedade do estado conjunto, não uma propriedade isolada de cada qubit.
+
+## Continuação de medições múltiplas
+
+Estado completo medindo o segundo qubit:
+
+$$
+\begin{aligned}
+|\psi\rangle={}&
+\frac{1}{\sqrt2}|00\rangle+
+\frac12|01\rangle\\
+&+\frac{1}{2\sqrt2}|10\rangle
+-\frac{1}{2\sqrt2}|11\rangle
+\end{aligned}
+$$
+
+Queremos calcular o apenas o primeiro qubit:
+
+1. Passo, precismos agrupar os termos pelo primeiro qubit
+
+$$
+\begin{aligned}
+|\psi\rangle={}&
+|0\rangle\otimes
+\left(\frac{1}{\sqrt2}|0\rangle+\frac12|1\rangle\right)\\
+&+
+|1\rangle\otimes
+\left(\frac{1}{2\sqrt2}|0\rangle-\frac{1}{2\sqrt2}|1\rangle\right)
+\end{aligned}
+$$
+
+2. Passo 2: Calcular as probabilidades
+
+Para obtermos P(X=0) (por que queremos obter isso?), calculamos a soma dos módulos dos coeficientes do primeiro grupo.
+
+$$
+P(X=0)=\left|\frac1{\sqrt2}\right|^2+
+\left|\frac12\right|^2
+$$
+
+isso dá no total: 75%
+
+Para obter $X=1$: 1 / 8 + 1 / 8 = 1 / 4, ou seja, 25%.
+
+3. Para calcular o estados após a medição
+
+Se o resultado for $X=0$, mantemos o primeiro grupo:
+
+$$
+|0\rangle\otimes
+\frac{
+\frac1{\sqrt2}|0\rangle+\frac12|1\rangle
+}{\sqrt{3}/2}
+$$
+
+Simplificando:
+
+$$
+\boxed{
+|0\rangle\otimes
+\left(
+\sqrt{\frac23}|0\rangle+
+\frac1{\sqrt3}|1\rangle
+\right)
+}
+$$
+
+Se o resultado for $X=1$:
+
+$$
+\boxed{
+|1\rangle\otimes
+\frac{|0\rangle-|1\rangle}{\sqrt2}
+}
+$$
+
+
+> [!NOTE]
+> Medir um qubit não siginifica necessariamente medir os demais
+
+5. Medindo o segundo qubit
+
+Agrupar os termos pelo segundo qubit
+
+$$
+\begin{aligned}
+|\psi\rangle={}&
+\left(
+\frac1{\sqrt2}|0\rangle+
+\frac1{2\sqrt2}|1\rangle
+\right)\otimes|0\rangle\\
+&+
+\left(
+\frac12|0\rangle-
+\frac1{2\sqrt2}|1\rangle
+\right)\otimes|1\rangle
+\end{aligned}
+$$
+
+Calcular as probabilidades:
+
+$$
+P(Y=0)=\frac12+\frac18=\frac58
+$$
+
+$$
+P(Y=1)=\frac14+\frac18=\frac38
+$$
+
+## 7. Operação e portas quânticas
+
