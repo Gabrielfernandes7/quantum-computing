@@ -1,0 +1,79 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560">
+  <defs>
+    <style>
+      .cream{fill:#FFF3D6}.teal{fill:#4EC8B7}.gold{fill:#F6D36B}.coral{fill:#F3A6A6}
+      .muted{fill:#9CAEA8}.line{fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .panel{fill:#12191B;stroke:#344440;stroke-width:1.5}
+      .hand{font-family:'Trebuchet MS',sans-serif}
+    </style>
+  </defs>
+  <rect width="1000" height="560" rx="24" fill="#0B0B0F"/>
+  <circle cx="500" cy="270" r="210" fill="none" stroke="#2C6B6A" stroke-width="1" opacity=".2"/>
+  <circle cx="500" cy="270" r="170" fill="none" stroke="#F6D36B" stroke-width="1" stroke-dasharray="3 10" opacity=".25"/>
+
+  <!-- Quantum waves -->
+  <path d="M65 275 C120 205 175 345 230 275 S340 205 395 275" class="line" stroke="#4EC8B7" stroke-width="3"/>
+  <path d="M605 275 C660 205 715 345 770 275 S880 205 935 275" class="line" stroke="#F6D36B" stroke-width="3"/>
+  <g fill="#4EC8B7">
+    <circle cx="90" cy="244" r="4"/><circle cx="210" cy="306" r="4"/>
+    <circle cx="345" cy="244" r="4"/>
+  </g>
+  <g fill="#F6D36B">
+    <circle cx="665" cy="244" r="4"/><circle cx="790" cy="306" r="4"/>
+    <circle cx="910" cy="244" r="4"/>
+  </g>
+
+  <!-- Central quantum processor -->
+  <g transform="translate(500 270)">
+    <circle r="120" fill="#101719" stroke="#4EC8B7" stroke-width="2"/>
+    <circle r="99" fill="none" stroke="#F6D36B" stroke-width="1.5" stroke-dasharray="5 8"/>
+    <rect x="-68" y="-68" width="136" height="136" rx="18" fill="#172526" stroke="#F6D36B" stroke-width="2"/>
+    <rect x="-48" y="-48" width="96" height="96" rx="10" fill="#0B0B0F" stroke="#4EC8B7" stroke-width="1.5"/>
+    <g stroke="#4EC8B7" stroke-width="2">
+      <path d="M-88 -35 H-68 M-88 0 H-68 M-88 35 H-68 M68 -35 H88 M68 0 H88 M68 35 H88"/>
+      <path d="M-35 -88 V-68 M0 -88 V-68 M35 -88 V-68 M-35 68 V88 M0 68 V88 M35 68 V88"/>
+    </g>
+    <g fill="#F6D36B">
+      <circle cx="-88" cy="-35" r="4"/><circle cx="-88" cy="0" r="4"/><circle cx="-88" cy="35" r="4"/>
+      <circle cx="88" cy="-35" r="4"/><circle cx="88" cy="0" r="4"/><circle cx="88" cy="35" r="4"/>
+    </g>
+    <path d="M-25 -20 H25 M0 -45 V45" class="line" stroke="#4EC8B7" stroke-width="2"/>
+    <circle cx="0" cy="0" r="19" fill="#F6D36B"/>
+    <circle cx="0" cy="0" r="7" fill="#0B0B0F"/>
+    <text x="0" y="78" text-anchor="middle" class="hand cream" font-size="12" letter-spacing="2">QUANTUM</text>
+  </g>
+
+  <!-- Cat mascot -->
+  <g transform="translate(500 102)">
+    <path d="M-39 5 L-47 -38 L-14 -20 Q0 -28 14 -20 L47 -38 L39 7" fill="#4EC8B7" opacity=".75"/>
+    <path d="M-34 7 L-40 -34 L-12 -17 Q0 -24 12 -17 L40 -34 L34 8 Q42 55 0 58 Q-42 55 -34 7Z" fill="#17191D" stroke="#F6D36B" stroke-width="1.5"/>
+    <path d="M-18 22 Q-10 30 -2 22 M2 22 Q10 30 18 22" class="line" stroke="#FFF3D6" stroke-width="2.5"/>
+    <path d="M-4 35 L0 39 L4 35" class="line" stroke="#F3A6A6" stroke-width="2"/>
+    <path d="M-28 34 Q-54 42 -48 60" class="line" stroke="#4EC8B7" stroke-width="3"/>
+    <path d="M28 34 Q54 42 48 60" class="line" stroke="#F6D36B" stroke-width="3"/>
+  </g>
+
+  <!-- Side annotations -->
+  <g class="hand">
+    <text x="85" y="170" class="cream" font-size="19">Informação</text>
+    <text x="85" y="194" class="muted" font-size="14">Representação de dados</text>
+    <path d="M150 207 L190 240" class="line" stroke="#4EC8B7" stroke-width="1.5"/>
+
+    <text x="760" y="170" class="cream" font-size="19">Fenômenos quânticos</text>
+    <text x="760" y="194" class="muted" font-size="14">Superposição e emaranhamento</text>
+    <path d="M815 207 L780 240" class="line" stroke="#F6D36B" stroke-width="1.5"/>
+  </g>
+
+  <!-- Bottom concept -->
+  <g class="hand" text-anchor="middle">
+    <text x="500" y="445" class="cream" font-size="25" font-weight="bold">Computação quântica</text>
+    <text x="500" y="475" class="muted" font-size="16">Processamento de informação explorando propriedades</text>
+    <text x="500" y="498" class="muted" font-size="16">fundamentais da mecânica quântica.</text>
+  </g>
+
+  <g fill="#F6D36B">
+    <circle cx="120" cy="410" r="3"/><circle cx="880" cy="410" r="3"/>
+    <circle cx="170" cy="90" r="2"/><circle cx="830" cy="90" r="2"/>
+  </g>
+</svg>

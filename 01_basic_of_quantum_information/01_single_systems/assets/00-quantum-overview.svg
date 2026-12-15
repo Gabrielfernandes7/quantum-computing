@@ -1,0 +1,123 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Panorama da informação quântica</title>
+  <desc id="desc">Comparação entre informação clássica, descrição simplificada da informação quântica e descrição geral.</desc>
+
+  <defs>
+    <style>
+      .t{font-family:Inter,'Segoe UI',Arial,sans-serif}
+      .math{font-family:'Cambria Math','Times New Roman',serif}
+      .cream{fill:#FFF3D6}.muted{fill:#A7B1B8}
+      .teal{fill:#4EC8B7}.gold{fill:#F6D36B}.coral{fill:#F3A6A6}
+      .card{fill:#141A20;stroke:#33434B;stroke-width:1.5}
+      .inner{fill:#10161B;stroke:#35434B;stroke-width:1.2}
+      .label{font-size:14px;font-weight:800;letter-spacing:2px}
+      .heading{font-size:25px;font-weight:750}
+      .body{font-size:17px}
+      .small{font-size:14px}
+      .line{stroke:#35434B;stroke-width:1.2}
+    </style>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#253039" opacity=".35"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#4EC8B7"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#0B0B0F"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <g class="t">
+    <text x="64" y="62" class="teal label">QUANTUM COMPUTING · AN ILLUSTRATED LEARNING JOURNEY</text>
+    <text x="64" y="132" class="cream" font-size="54" font-weight="800">Panorama da <tspan class="teal">informação</tspan></text>
+    <text x="64" y="177" class="cream" font-size="54" font-weight="800">quântica.</text>
+    <text x="66" y="211" class="muted" font-size="18">Como representar estados, transformar informações e descrever medições.</text>
+    <path d="M64 240H1536" class="line"/>
+  </g>
+
+  <!-- Classical information -->
+  <g class="t">
+    <rect x="64" y="275" width="440" height="435" rx="22" class="card"/>
+    <rect x="64" y="275" width="440" height="8" rx="4" fill="#F6D36B"/>
+    <text x="94" y="326" class="gold label">01 · INFORMAÇÃO CLÁSSICA</text>
+    <text x="94" y="366" class="cream heading">Estados definidos</text>
+    <text x="94" y="397" class="muted body">Um bit pode assumir 0 ou 1.</text>
+
+    <g>
+      <circle cx="185" cy="478" r="49" fill="#342C18" stroke="#F6D36B" stroke-width="2"/>
+      <text x="185" y="492" class="gold math" font-size="42" text-anchor="middle">0</text>
+      <circle cx="375" cy="478" r="49" fill="#342C18" stroke="#F6D36B" stroke-width="2"/>
+      <text x="375" y="492" class="gold math" font-size="42" text-anchor="middle">1</text>
+      <path d="M237 478H323" stroke="#F6D36B" stroke-width="2" stroke-dasharray="5 7"/>
+      <text x="280" y="460" class="muted small" text-anchor="middle">ou</text>
+    </g>
+
+    <rect x="94" y="560" width="380" height="112" rx="14" class="inner"/>
+    <text x="118" y="591" class="gold label">COM INCERTEZA</text>
+    <text x="118" y="632" class="cream math" font-size="29">v = [ p₀   p₁ ]ᵀ</text>
+    <text x="118" y="654" class="muted small">Vetor de probabilidades</text>
+    <text x="94" y="697" class="muted small">Entradas reais, não negativas e soma igual a 1.</text>
+  </g>
+
+  <!-- Quantum simplified -->
+  <g class="t">
+    <rect x="580" y="275" width="440" height="435" rx="22" class="card"/>
+    <rect x="580" y="275" width="440" height="8" rx="4" fill="#4EC8B7"/>
+    <text x="610" y="326" class="teal label">02 · DESCRIÇÃO SIMPLIFICADA</text>
+    <text x="610" y="366" class="cream heading">Estados quânticos</text>
+    <text x="610" y="397" class="muted body">O estado é representado por um vetor.</text>
+
+    <rect x="610" y="432" width="380" height="100" rx="16" class="inner"/>
+    <text x="800" y="493" class="teal math" font-size="37" text-anchor="middle">|ψ⟩ = α|0⟩ + β|1⟩</text>
+
+    <g>
+      <path d="M800 546V575" stroke="#4EC8B7" stroke-width="2" marker-end="url(#arrow)"/>
+      <rect x="640" y="590" width="320" height="65" rx="14" fill="#15322F" stroke="#4EC8B7"/>
+      <text x="800" y="617" class="cream body" text-anchor="middle">|α|² + |β|² = 1</text>
+      <text x="800" y="640" class="teal small" text-anchor="middle">Normalização do estado</text>
+    </g>
+    <text x="610" y="697" class="muted small">Operações descritas por matrizes unitárias.</text>
+  </g>
+
+  <!-- General quantum description -->
+  <g class="t">
+    <rect x="1096" y="275" width="440" height="435" rx="22" class="card"/>
+    <rect x="1096" y="275" width="440" height="8" rx="4" fill="#F3A6A6"/>
+    <text x="1126" y="326" class="coral label">03 · DESCRIÇÃO GERAL</text>
+    <text x="1126" y="366" class="cream heading">Formulação abrangente</text>
+    <text x="1126" y="397" class="muted body">Uma representação mais geral do sistema.</text>
+
+    <rect x="1126" y="432" width="380" height="100" rx="16" class="inner"/>
+    <text x="1316" y="492" class="coral math" font-size="39" text-anchor="middle">ρ</text>
+    <text x="1316" y="518" class="muted small" text-anchor="middle">Matriz de densidade</text>
+
+    <g>
+      <rect x="1126" y="560" width="172" height="94" rx="13" fill="#252027" stroke="#F3A6A6"/>
+      <text x="1212" y="591" class="cream body" text-anchor="middle">Operações</text>
+      <text x="1212" y="622" class="coral small" text-anchor="middle">Mais gerais</text>
+      <rect x="1330" y="560" width="176" height="94" rx="13" fill="#252027" stroke="#F3A6A6"/>
+      <text x="1418" y="591" class="cream body" text-anchor="middle">Medições</text>
+      <text x="1418" y="622" class="coral small" text-anchor="middle">Mais gerais</text>
+    </g>
+    <text x="1126" y="697" class="muted small">Inclui a descrição simplificada como caso especial.</text>
+  </g>
+
+  <!-- Relationship -->
+  <g class="t">
+    <rect x="64" y="752" width="1472" height="150" rx="22" fill="#171D22" stroke="#35434B"/>
+    <text x="94" y="790" class="gold label">IDEIA CENTRAL</text>
+    <text x="94" y="828" class="cream" font-size="24" font-weight="700">Representar → Transformar → Medir</text>
+    <text x="94" y="863" class="muted body">Vetores e matrizes oferecem uma linguagem matemática para descrever sistemas clássicos e quânticos.</text>
+    <path d="M1030 777V878" class="line"/>
+    <text x="1060" y="806" class="teal label">VISÃO DE APRENDIZADO</text>
+    <text x="1060" y="840" class="cream body">Começamos com vetores e operações unitárias.</text>
+    <text x="1060" y="870" class="muted body">Depois ampliamos para a descrição geral.</text>
+  </g>
+
+  <g class="t">
+    <text x="64" y="955" class="muted small">SISTEMAS QUÂNTICOS INDIVIDUAIS</text>
+    <text x="1536" y="955" class="teal small" text-anchor="end">01 / 06 · OVERVIEW</text>
+  </g>
+</svg>

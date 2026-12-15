@@ -1,0 +1,150 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650">
+  <defs>
+    <style>
+      .cream{fill:#FFF3D6}
+      .teal{fill:#4EC8B7}
+      .gold{fill:#F6D36B}
+      .coral{fill:#F3A6A6}
+      .muted{fill:#A2B1AB}
+      .line{fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .hand{font-family:'Trebuchet MS',sans-serif}
+    </style>
+    <filter id="glowTeal" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="glowGold" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <clipPath id="boxInterior">
+      <path d="M245 230 L500 145 L755 230 L755 490 L245 490Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1000" height="650" rx="24" fill="#0B0B0F"/>
+
+  <!-- Background orbital details -->
+  <ellipse cx="500" cy="330" rx="390" ry="220"
+           transform="rotate(-13 500 330)"
+           class="line" stroke="#2C6B6A" stroke-width="1.5" opacity=".35"/>
+  <ellipse cx="500" cy="330" rx="340" ry="185"
+           transform="rotate(16 500 330)"
+           class="line" stroke="#F6D36B" stroke-width="1" opacity=".2"/>
+
+  <g fill="#F6D36B">
+    <circle cx="143" cy="185" r="3"/>
+    <circle cx="825" cy="170" r="3"/>
+    <circle cx="870" cy="430" r="2"/>
+    <circle cx="160" cy="450" r="2"/>
+  </g>
+  <g fill="#4EC8B7">
+    <circle cx="190" cy="270" r="3"/>
+    <circle cx="805" cy="300" r="3"/>
+    <circle cx="270" cy="120" r="2"/>
+  </g>
+
+  <!-- Title -->
+  <text x="500" y="75" text-anchor="middle"
+        class="hand cream" font-size="31" font-weight="bold">
+    O GATO DE SCHRÖDINGER
+  </text>
+  <text x="500" y="108" text-anchor="middle"
+        class="hand muted" font-size="16">
+    Uma metáfora visual para a superposição quântica
+  </text>
+
+  <!-- Box glow -->
+  <path d="M245 230 L500 145 L755 230 L755 490 L245 490Z"
+        fill="#4EC8B7" opacity=".06" filter="url(#glowTeal)"/>
+
+  <!-- Box interior -->
+  <path d="M245 230 L500 145 L755 230 L755 490 L245 490Z"
+        fill="#11191A" stroke="#4EC8B7" stroke-width="2"/>
+
+  <!-- Quantum states inside box -->
+  <g clip-path="url(#boxInterior)">
+    <!-- Teal state -->
+    <g transform="translate(450 325)" opacity=".72">
+      <path d="M-70 -30 L-82 -105 L-28 -75 Q0 -95 28 -75 L82 -105 L70 -25
+               Q95 75 0 90 Q-95 75 -70 -30Z"
+            fill="#4EC8B7" opacity=".22" filter="url(#glowTeal)"/>
+      <path d="M-70 -30 L-82 -105 L-28 -75 Q0 -95 28 -75 L82 -105 L70 -25
+               Q95 75 0 90 Q-95 75 -70 -30Z"
+            fill="#4EC8B7" stroke="#4EC8B7" stroke-width="2"/>
+      <path d="M-30 -8 Q-15 5 0 -8 M10 -8 Q25 5 40 -8"
+            class="line" stroke="#0B0B0F" stroke-width="4"/>
+      <path d="M-5 13 L0 18 L5 13"
+            class="line" stroke="#0B0B0F" stroke-width="3"/>
+    </g>
+
+    <!-- Gold state -->
+    <g transform="translate(550 325)" opacity=".78">
+      <path d="M-70 -30 L-82 -105 L-28 -75 Q0 -95 28 -75 L82 -105 L70 -25
+               Q95 75 0 90 Q-95 75 -70 -30Z"
+            fill="#F6D36B" opacity=".2" filter="url(#glowGold)"/>
+      <path d="M-70 -30 L-82 -105 L-28 -75 Q0 -95 28 -75 L82 -105 L70 -25
+               Q95 75 0 90 Q-95 75 -70 -30Z"
+            fill="#F6D36B" stroke="#F6D36B" stroke-width="2"/>
+      <path d="M-30 -8 Q-15 5 0 -8 M10 -8 Q25 5 40 -8"
+            class="line" stroke="#0B0B0F" stroke-width="4"/>
+      <path d="M-5 13 L0 18 L5 13"
+            class="line" stroke="#0B0B0F" stroke-width="3"/>
+    </g>
+
+    <!-- Central black mascot -->
+    <g transform="translate(500 325)">
+      <path d="M-70 -30 L-82 -105 L-28 -75 Q0 -95 28 -75 L82 -105 L70 -25
+               Q95 75 0 90 Q-95 75 -70 -30Z"
+            fill="#17191D" stroke="#FFF3D6" stroke-width="2"/>
+      <path d="M-31 -8 Q-16 5 -2 -8 M2 -8 Q16 5 31 -8"
+            class="line" stroke="#FFF3D6" stroke-width="4"/>
+      <path d="M-5 14 L0 19 L5 14"
+            class="line" stroke="#F3A6A6" stroke-width="3"/>
+      <path d="M-40 18 L-67 12 M-40 30 L-68 34 M40 18 L67 12 M40 30 L68 34"
+            class="line" stroke="#F6D36B" stroke-width="1.5"/>
+      <path d="M-65 65 Q-95 85 -90 110"
+            class="line" stroke="#4EC8B7" stroke-width="4"/>
+    </g>
+
+    <!-- Quantum particles -->
+    <g fill="#FFF3D6">
+      <circle cx="350" cy="280" r="3"/>
+      <circle cx="650" cy="260" r="3"/>
+      <circle cx="390" cy="420" r="2"/>
+      <circle cx="620" cy="420" r="2"/>
+    </g>
+  </g>
+
+  <!-- Box edges -->
+  <path d="M245 230 L500 145 L755 230"
+        class="line" stroke="#F6D36B" stroke-width="3"/>
+  <path d="M245 230 V490 L500 565 L755 490 V230"
+        class="line" stroke="#4EC8B7" stroke-width="3"/>
+  <path d="M500 145 V220"
+        class="line" stroke="#F6D36B" stroke-width="2" opacity=".7"/>
+  <path d="M245 490 L500 410 L755 490"
+        class="line" stroke="#4EC8B7" stroke-width="1.5" opacity=".5"/>
+
+  <!-- Box corners -->
+  <g fill="#F6D36B">
+    <circle cx="245" cy="230" r="5"/>
+    <circle cx="500" cy="145" r="5"/>
+    <circle cx="755" cy="230" r="5"/>
+  </g>
+
+  <!-- Orbiting particles -->
+  <path d="M180 335 C190 270 235 250 280 260"
+        class="line" stroke="#4EC8B7" stroke-width="1.5" stroke-dasharray="4 7"/>
+  <path d="M720 260 C780 250 815 285 830 340"
+        class="line" stroke="#F6D36B" stroke-width="1.5" stroke-dasharray="4 7"/>
+
+  <!-- Bottom explanation -->
+  <text x="500" y="600" text-anchor="middle"
+        class="hand cream" font-size="19" font-weight="bold">
+    Dois estados possíveis · Um sistema quântico
+  </text>
+  <text x="500" y="626" text-anchor="middle"
+        class="hand muted" font-size="14">
+    A analogia de Schrödinger questiona a interpretação da superposição em sistemas macroscópicos.
+  </text>
+</svg>

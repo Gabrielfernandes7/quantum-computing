@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Notação de Dirac — Bra e Ket</title>
+  <desc id="svg-desc">Infográfico didático sobre a notação de Dirac: ket como vetor coluna, bra como vetor linha, produto interno como escalar, produto externo como matriz e as quatro matrizes da base computacional.</desc>
+
+  <defs>
+    <style>
+      .display { font-family: Inter, 'Segoe UI', Arial, sans-serif; }
+      .hand { font-family: 'Trebuchet MS', 'Segoe UI', sans-serif; font-style: italic; }
+      .cream { fill: #FFF3D6; }
+      .muted { fill: #A7B1B8; }
+      .teal { fill: #4EC8B7; }
+      .gold { fill: #F6D36B; }
+      .coral { fill: #F3A6A6; }
+      .card { fill: #141A20; stroke: #2B3740; stroke-width: 1.5; }
+      .inner { fill: #10161B; stroke: #33434B; stroke-width: 1.2; }
+      .label { font-size: 15px; font-weight: 700; letter-spacing: 1.8px; }
+      .section-title { font-size: 23px; font-weight: 750; }
+      .body { font-size: 17px; }
+      .small { font-size: 14px; }
+      .formula { font-family: 'Cambria Math', 'STIX Two Math', 'Times New Roman', serif; fill: #FFF3D6; }
+      .matrix-line { fill: none; stroke: #FFF3D6; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+      .thin-line { stroke: #35434B; stroke-width: 1.2; }
+    </style>
+
+    <pattern id="micro-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#253039" stroke-width="1" opacity=".32"/>
+    </pattern>
+
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="10" flood-color="#000000" flood-opacity=".22"/>
+    </filter>
+
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#4EC8B7"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="1180" fill="#0B0B0F"/>
+  <rect width="1600" height="1180" fill="url(#micro-grid)" opacity=".44"/>
+  <path d="M0 190H1600" stroke="#26323A" stroke-width="1.5"/>
+  <circle cx="1510" cy="85" r="3" fill="#F6D36B"/>
+  <circle cx="1530" cy="108" r="2" fill="#4EC8B7"/>
+  <path d="M1470 42C1510 4 1570 20 1587 58" fill="none" stroke="#4EC8B7" stroke-width="1.4" opacity=".45" stroke-dasharray="4 7"/>
+
+  <!-- Header -->
+  <g class="display">
+    <rect x="64" y="48" width="9" height="9" rx="2" transform="rotate(45 68.5 52.5)" fill="#F6D36B"/>
+    <text x="88" y="58" class="cream label">QUANTUM COMPUTING</text>
+    <text x="88" y="82" class="muted small" letter-spacing="2">AN ILLUSTRATED LEARNING JOURNEY</text>
+
+    <text x="64" y="139" class="cream" font-size="53" font-weight="800">Notação de <tspan fill="#4EC8B7">Dirac</tspan></text>
+    <text x="67" y="169" class="muted" font-size="19">A linguagem vetorial que conecta estados, amplitudes e operações.</text>
+
+    <rect x="1330" y="50" width="206" height="42" rx="21" fill="#1B252A" stroke="#4EC8B7" stroke-width="1.2"/>
+    <text x="1433" y="77" class="teal" font-size="15" font-weight="800" text-anchor="middle" letter-spacing="1.5">03 / 06 · FUNDAMENTOS</text>
+
+    <!-- Small contextual cat mascot -->
+    <g transform="translate(1500 145)">
+      <ellipse cx="0" cy="0" rx="31" ry="25" fill="none" stroke="#F6D36B" stroke-width="1.2" opacity=".65" transform="rotate(-22)"/>
+      <path d="M-22 -4L-25 -25L-8 -14Q0 -19 8 -14L25 -25L22 -3Q27 17 0 20Q-27 17 -22 -4Z" fill="#151B21" stroke="#4EC8B7" stroke-width="2"/>
+      <path d="M-13 1Q-8 7 -3 1M3 1Q8 7 13 1" fill="none" stroke="#F6D36B" stroke-width="2.3" stroke-linecap="round"/>
+      <path d="M-2 9L2 9L0 12Z" fill="#F3A6A6"/>
+      <circle cx="-25" cy="-22" r="2.5" fill="#F6D36B"/>
+    </g>
+  </g>
+
+  <!-- Section 1: Kets and bras -->
+  <g class="display" filter="url(#soft-shadow)">
+    <rect x="64" y="218" width="716" height="220" rx="22" class="card"/>
+    <rect x="64" y="218" width="7" height="220" rx="3.5" fill="#4EC8B7"/>
+    <text x="96" y="257" class="teal label">01 · KET</text>
+    <text x="96" y="288" class="cream section-title">Vetor coluna</text>
+    <text x="96" y="316" class="muted small">Representa o estado como uma coluna de amplitudes.</text>
+
+    <g transform="translate(116 348)">
+      <text x="0" y="17" class="formula" font-size="31">|0⟩ =</text>
+      <path d="M111 -7H101V42H111M150 -7H160V42H150" class="matrix-line"/>
+      <text x="131" y="9" class="formula" font-size="24" text-anchor="middle">1</text>
+      <text x="131" y="36" class="formula" font-size="24" text-anchor="middle">0</text>
+    </g>
+    <g transform="translate(378 348)">
+      <text x="0" y="17" class="formula" font-size="31">|1⟩ =</text>
+      <path d="M111 -7H101V42H111M150 -7H160V42H150" class="matrix-line"/>
+      <text x="131" y="9" class="formula" font-size="24" text-anchor="middle">0</text>
+      <text x="131" y="36" class="formula" font-size="24" text-anchor="middle">1</text>
+    </g>
+    <rect x="624" y="244" width="122" height="32" rx="16" fill="#15322F"/>
+    <text x="685" y="265" class="teal small" font-weight="700" text-anchor="middle">2 × 1</text>
+
+    <rect x="820" y="218" width="716" height="220" rx="22" class="card"/>
+    <rect x="820" y="218" width="7" height="220" rx="3.5" fill="#F6D36B"/>
+    <text x="852" y="257" class="gold label">02 · BRA</text>
+    <text x="852" y="288" class="cream section-title">Vetor linha</text>
+    <text x="852" y="316" class="muted small">É o vetor associado ao ket pela transposição conjugada.</text>
+
+    <g transform="translate(872 348)">
+      <text x="0" y="17" class="formula" font-size="31">⟨0| =</text>
+      <path d="M132 -7V-13H223V-7M132 31V37H223V31" class="matrix-line"/>
+      <text x="155" y="17" class="formula" font-size="24" text-anchor="middle">1</text>
+      <text x="199" y="17" class="formula" font-size="24" text-anchor="middle">0</text>
+    </g>
+    <g transform="translate(1196 348)">
+      <text x="0" y="17" class="formula" font-size="31">⟨1| =</text>
+      <path d="M132 -7V-13H223V-7M132 31V37H223V31" class="matrix-line"/>
+      <text x="155" y="17" class="formula" font-size="24" text-anchor="middle">0</text>
+      <text x="199" y="17" class="formula" font-size="24" text-anchor="middle">1</text>
+    </g>
+    <rect x="1380" y="244" width="122" height="32" rx="16" fill="#342C18"/>
+    <text x="1441" y="265" class="gold small" font-weight="700" text-anchor="middle">1 × 2</text>
+  </g>
+
+  <!-- Connector between representations -->
+  <g class="display">
+    <path d="M800 446V463" stroke="#4EC8B7" stroke-width="2" marker-end="url(#arrow-teal)"/>
+    <text x="817" y="458" class="muted small">multiplicação</text>
+  </g>
+
+  <!-- Section 2: Inner and outer products -->
+  <g class="display" filter="url(#soft-shadow)">
+    <!-- Inner product -->
+    <rect x="64" y="478" width="716" height="286" rx="22" class="card"/>
+    <text x="96" y="518" class="teal label">03 · PRODUTO INTERNO</text>
+    <text x="96" y="550" class="cream section-title">Bra × Ket → escalar</text>
+    <rect x="596" y="497" width="150" height="32" rx="16" fill="#15322F"/>
+    <text x="671" y="518" class="teal small" font-weight="700" text-anchor="middle">(1 × 2) · (2 × 1)</text>
+
+    <rect x="96" y="574" width="652" height="105" rx="15" class="inner"/>
+    <text x="125" y="637" class="formula" font-size="34">⟨0|1⟩</text>
+    <text x="265" y="637" class="muted" font-size="25">=</text>
+    <g transform="translate(316 603)">
+      <path d="M0 0V-7H68V0M0 32V39H68V32" class="matrix-line"/>
+      <text x="21" y="22" class="formula" font-size="24" text-anchor="middle">1</text>
+      <text x="49" y="22" class="formula" font-size="24" text-anchor="middle">0</text>
+    </g>
+    <text x="405" y="637" class="muted" font-size="25">×</text>
+    <g transform="translate(448 603)">
+      <path d="M0 0H-7V39H0M36 0H43V39H36" class="matrix-line"/>
+      <text x="18" y="14" class="formula" font-size="22" text-anchor="middle">0</text>
+      <text x="18" y="35" class="formula" font-size="22" text-anchor="middle">1</text>
+    </g>
+    <text x="520" y="637" class="muted" font-size="25">=</text>
+    <rect x="570" y="596" width="112" height="60" rx="12" fill="#15322F" stroke="#4EC8B7" stroke-width="1.2"/>
+    <text x="626" y="637" class="teal formula" font-size="34" font-weight="700" text-anchor="middle">0</text>
+    <text x="96" y="713" class="cream body">Resultado: <tspan fill="#4EC8B7" font-weight="700">um número</tspan>, não uma matriz.</text>
+    <text x="96" y="740" class="formula" font-size="18" fill="#A7B1B8">⟨0|0⟩ = 1  ·  ⟨1|1⟩ = 1  ·  ⟨0|1⟩ = ⟨1|0⟩ = 0</text>
+
+    <!-- Outer product -->
+    <rect x="820" y="478" width="716" height="286" rx="22" class="card"/>
+    <text x="852" y="518" class="gold label">04 · PRODUTO EXTERNO</text>
+    <text x="852" y="550" class="cream section-title">Ket × Bra → matriz</text>
+    <rect x="1352" y="497" width="150" height="32" rx="16" fill="#342C18"/>
+    <text x="1427" y="518" class="gold small" font-weight="700" text-anchor="middle">(2 × 1) · (1 × 2)</text>
+
+    <rect x="852" y="574" width="652" height="105" rx="15" class="inner"/>
+    <text x="878" y="637" class="formula" font-size="31">|0⟩⟨1|</text>
+    <text x="1010" y="637" class="muted" font-size="25">=</text>
+    <g transform="translate(1056 600)">
+      <path d="M0 0H-7V42H0M29 0H36V42H29" class="matrix-line"/>
+      <text x="14" y="16" class="formula" font-size="22" text-anchor="middle">1</text>
+      <text x="14" y="37" class="formula" font-size="22" text-anchor="middle">0</text>
+    </g>
+    <text x="1112" y="637" class="muted" font-size="25">×</text>
+    <g transform="translate(1152 600)">
+      <path d="M0 0V-7H75V0M0 35V42H75V35" class="matrix-line"/>
+      <text x="22" y="24" class="formula" font-size="22" text-anchor="middle">0</text>
+      <text x="57" y="24" class="formula" font-size="22" text-anchor="middle">1</text>
+    </g>
+    <text x="1245" y="637" class="muted" font-size="25">=</text>
+    <g transform="translate(1290 596)">
+      <path d="M0 0H-7V53H0M75 0H82V53H75" class="matrix-line"/>
+      <text x="16" y="22" class="formula" font-size="20" text-anchor="middle">0</text>
+      <text x="58" y="22" class="gold formula" font-size="20" text-anchor="middle" font-weight="700">1</text>
+      <text x="16" y="47" class="formula" font-size="20" text-anchor="middle">0</text>
+      <text x="58" y="47" class="formula" font-size="20" text-anchor="middle">0</text>
+    </g>
+    <text x="852" y="713" class="cream body">Resultado: <tspan fill="#F6D36B" font-weight="700">uma matriz 2 × 2</tspan>.</text>
+    <text x="852" y="740" class="muted small">O ket fornece o índice da linha; o bra fornece o índice da coluna.</text>
+  </g>
+
+  <!-- Section 3: Four outer products -->
+  <g class="display">
+    <text x="64" y="814" class="gold label">05 · AS QUATRO MATRIZES DA BASE</text>
+    <text x="64" y="842" class="muted small">Cada produto externo coloca um único 1 na posição correspondente aos índices a e b.</text>
+
+    <!-- Tile 00 -->
+    <g filter="url(#soft-shadow)">
+      <rect x="64" y="866" width="350" height="169" rx="18" class="card"/>
+      <text x="88" y="902" class="teal formula" font-size="28">|0⟩⟨0|</text>
+      <text x="88" y="927" class="muted small">linha 0 · coluna 0</text>
+      <g transform="translate(270 894)">
+        <path d="M0 0H-8V100H0M104 0H112V100H104" class="matrix-line"/>
+        <rect x="8" y="8" width="40" height="40" rx="6" fill="#153A35" stroke="#4EC8B7"/>
+        <rect x="56" y="8" width="40" height="40" rx="6" fill="#1B2228" stroke="#33434B"/>
+        <rect x="8" y="56" width="40" height="40" rx="6" fill="#1B2228" stroke="#33434B"/>
+        <rect x="56" y="56" width="40" height="40" rx="6" fill="#1B2228" stroke="#33434B"/>
+        <g class="formula" font-size="22" text-anchor="middle">
+          <text x="28" y="36" fill="#4EC8B7" font-weight="700">1</text><text x="76" y="36">0</text><text x="28" y="84">0</text><text x="76" y="84">0</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Tile 01 -->
+    <g filter="url(#soft-shadow)">
+      <rect x="434" y="866" width="350" height="169" rx="18" class="card"/>
+      <text x="458" y="902" class="gold formula" font-size="28">|0⟩⟨1|</text>
+      <text x="458" y="927" class="muted small">linha 0 · coluna 1</text>
+      <g transform="translate(640 894)">
+        <path d="M0 0H-8V100H0M104 0H112V100H104" class="matrix-line"/>
+        <rect x="8" y="8" width="40" height="40" rx="6" fill="#1B2228" stroke="#33434B"/>
+        <rect x="56" y="8" width="40" height="40" rx="6" fill="#3A321C" stroke="#F6D36B"/>
+        <rect x="8" y="56" width="40" height="40" rx="6" fill="#1B2228" stroke="#33434B"/>
+        <rect x="56" y="56" width="40" height="40" rx="6" fill="#1B2228" stroke="#33434B"/>
+        <g class="formula" font-size="22" text-anchor="middle">
+          <text x="28" y="36">0</text><text x="76" y="36" fill="#F6D36B" font-weight="700">1</text><text x="28" y="84">0</text><text x="76" y="84">0</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Tile 10 -->
+    <g filter="url(#soft-shadow)">
+      <rect x="804" y="866" width="350" height="169" rx="18" class="card"/>
+      <text x="828" y="902" class="coral formula" font-size="28">|1⟩⟨0|</text>
+      <text x="828" y="927" class="muted small">linha 1 · coluna 0</text>
+      <g transform="translate(1010 894)">
+        <path d="M0 0H-8V100H0M104 0H112V100H104" class="matrix-line"/>
+        <rect x="8" y="8" width="40" height="40" rx="6" fill="#1B2228" stroke="#33434B"/>
+        <rect x="56" y="8" width="40" height="40" rx="6" fill="#1B2228" stroke="#33434B"/>
+        <rect x="8" y="56" width="40" height="40" rx="6" fill="#392426" stroke="#F3A6A6"/>
+        <rect x="56" y="56" width="40" height="40" rx="6" fill="#1B2228" stroke="#33434B"/>
+        <g class="formula" font-size="22" text-anchor="middle">
+          <text x="28" y="36">0</text><text x="76" y="36">0</text><text x="28" y="84" fill="#F3A6A6" font-weight="700">1</text><text x="76" y="84">0</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Tile 11 -->
+    <g filter="url(#soft-shadow)">
+      <rect x="1174" y="866" width="362" height="169" rx="18" class="card"/>
+      <text x="1198" y="902" class="teal formula" font-size="28">|1⟩⟨1|</text>
+      <text x="1198" y="927" class="muted small">linha 1 · coluna 1</text>
+      <g transform="translate(1392 894)">
+        <path d="M0 0H-8V100H0M104 0H112V100H104" class="matrix-line"/>
+        <rect x="8" y="8" width="40" height="40" rx="6" fill="#1B2228" stroke="#33434B"/>
+        <rect x="56" y="8" width="40" height="40" rx="6" fill="#1B2228" stroke="#33434B"/>
+        <rect x="8" y="56" width="40" height="40" rx="6" fill="#1B2228" stroke="#33434B"/>
+        <rect x="56" y="56" width="40" height="40" rx="6" fill="#153A35" stroke="#4EC8B7"/>
+        <g class="formula" font-size="22" text-anchor="middle">
+          <text x="28" y="36">0</text><text x="76" y="36">0</text><text x="28" y="84">0</text><text x="76" y="84" fill="#4EC8B7" font-weight="700">1</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Scientific correction / takeaway -->
+  <g class="display">
+    <rect x="64" y="1056" width="1472" height="82" rx="18" fill="#171D22" stroke="#F6D36B" stroke-width="1.2"/>
+    <rect x="64" y="1056" width="6" height="82" rx="3" fill="#F6D36B"/>
+    <text x="91" y="1085" class="gold label">REGRA PARA LER A MATRIZ</text>
+    <text x="91" y="1114" class="cream body">Em <tspan class="formula" font-size="21" fill="#FFF3D6">|a⟩⟨b|</tspan>, o elemento 1 aparece na <tspan fill="#4EC8B7" font-weight="700">linha a</tspan> e na <tspan fill="#F6D36B" font-weight="700">coluna b</tspan>.</text>
+    <path d="M852 1070V1124" class="thin-line"/>
+    <text x="882" y="1087" class="muted small">Para estados com amplitudes complexas:</text>
+    <text x="882" y="1118" class="formula" font-size="27">⟨ψ| = (|ψ⟩)†</text>
+    <text x="1060" y="1117" class="muted small">transposta + conjugação complexa</text>
+  </g>
+
+  <!-- Footer -->
+  <g class="display">
+    <text x="64" y="1166" class="muted" font-size="12" letter-spacing="1.1">QUANTUM COMPUTING · INDIVIDUAL QUANTUM SYSTEMS</text>
+    <text x="1536" y="1166" class="teal" font-size="12" font-weight="700" text-anchor="end" letter-spacing="1.1">UNDERSTAND · REPRESENT · EXPLORE</text>
+  </g>
+</svg>

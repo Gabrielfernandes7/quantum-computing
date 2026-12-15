@@ -1,0 +1,98 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 310" width="1100" height="310">
+  <defs>
+    <style>
+      .cream{fill:#FFF3D6}
+      .teal{fill:#4EC8B7}
+      .gold{fill:#F6D36B}
+      .coral{fill:#F3A6A6}
+      .muted{fill:#AEBBB5}
+      .body{font:17px 'Trebuchet MS',sans-serif;fill:#D7DDD7}
+      .small{font:14px 'Trebuchet MS',sans-serif;fill:#AEBBB5}
+      .heading{font:bold 27px 'Trebuchet MS',sans-serif;fill:#FFF3D6}
+      .panel{fill:#12191B;stroke:#344440;stroke-width:1.5}
+      .line{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+
+  <rect width="1100" height="310" rx="22" fill="#0B0B0F"/>
+
+  <!-- Decorative elements -->
+  <circle cx="1030" cy="35" r="100" stroke="#2C6B6A" stroke-width="1" opacity=".25"/>
+  <circle cx="60" cy="270" r="100" stroke="#4EC8B7" stroke-width="1" opacity=".12"/>
+  <g fill="#F6D36B">
+    <circle cx="1015" cy="75" r="3"/>
+    <circle cx="1060" cy="130" r="2"/>
+    <circle cx="75" cy="55" r="2"/>
+  </g>
+
+  <!-- Section title -->
+  <text x="50" y="62" class="heading">Como construir um qubit físico?</text>
+  <text x="52" y="89" class="small">Diferentes sistemas físicos podem implementar qubits.</text>
+
+  <!-- Superconducting -->
+  <g transform="translate(48 115)">
+    <rect width="190" height="155" rx="15" class="panel"/>
+    <g transform="translate(95 48)">
+      <path d="M-38 0 C-28 -25 -12 -25 0 0 S28 25 38 0" class="line" stroke="#4EC8B7" stroke-width="3"/>
+      <path d="M-38 12 H38" class="line" stroke="#F6D36B" stroke-width="1.5" stroke-dasharray="4 5"/>
+      <circle cx="-38" cy="0" r="5" fill="#F6D36B"/>
+      <circle cx="38" cy="0" r="5" fill="#F6D36B"/>
+    </g>
+    <text x="95" y="108" text-anchor="middle" class="body">Supercondutores</text>
+    <text x="95" y="132" text-anchor="middle" class="small">Circuitos elétricos</text>
+  </g>
+
+  <!-- Trapped ions -->
+  <g transform="translate(253 115)">
+    <rect width="190" height="155" rx="15" class="panel"/>
+    <g transform="translate(95 47)">
+      <path d="M-42 0 H42 M0 -28 V28" class="line" stroke="#52615D" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <circle cx="-27" cy="0" r="8" fill="#4EC8B7"/>
+      <circle cx="0" cy="0" r="8" fill="#F6D36B"/>
+      <circle cx="27" cy="0" r="8" fill="#4EC8B7"/>
+      <path d="M-27 -16 V-26 M0 -16 V-26 M27 -16 V-26" class="line" stroke="#F3A6A6" stroke-width="2"/>
+    </g>
+    <text x="95" y="108" text-anchor="middle" class="body">Íons aprisionados</text>
+    <text x="95" y="132" text-anchor="middle" class="small">Átomos ionizados</text>
+  </g>
+
+  <!-- Photons -->
+  <g transform="translate(458 115)">
+    <rect width="190" height="155" rx="15" class="panel"/>
+    <g transform="translate(95 47)">
+      <path d="M-45 0 C-30 -25 -15 25 0 0 S30 -25 45 0" class="line" stroke="#F6D36B" stroke-width="2.5"/>
+      <path d="M-45 13 H45" class="line" stroke="#4EC8B7" stroke-width="1.5" stroke-dasharray="3 5"/>
+      <circle cx="0" cy="0" r="7" fill="#F6D36B"/>
+    </g>
+    <text x="95" y="108" text-anchor="middle" class="body">Fótons</text>
+    <text x="95" y="132" text-anchor="middle" class="small">Partículas de luz</text>
+  </g>
+
+  <!-- Topological -->
+  <g transform="translate(663 115)">
+    <rect width="190" height="155" rx="15" class="panel"/>
+    <g transform="translate(95 47)">
+      <path d="M-35 -10 C-35 -35 35 -35 35 -10 C35 15 -35 15 -35 -10Z" class="line" stroke="#4EC8B7" stroke-width="2.5"/>
+      <path d="M-35 0 C-35 25 35 25 35 0" class="line" stroke="#F6D36B" stroke-width="2.5"/>
+      <circle cx="-35" cy="-5" r="4" fill="#F3A6A6"/>
+      <circle cx="35" cy="-5" r="4" fill="#F3A6A6"/>
+    </g>
+    <text x="95" y="108" text-anchor="middle" class="body">Topológicos</text>
+    <text x="95" y="132" text-anchor="middle" class="small">Estados protegidos</text>
+  </g>
+
+  <!-- Neutral atoms -->
+  <g transform="translate(868 115)">
+    <rect width="190" height="155" rx="15" class="panel"/>
+    <g transform="translate(95 47)">
+      <circle cx="-23" cy="0" r="11" stroke="#4EC8B7" stroke-width="2" fill="#1B3433"/>
+      <circle cx="23" cy="0" r="11" stroke="#F6D36B" stroke-width="2" fill="#35301C"/>
+      <path d="M-23 -18 V-28 M23 -18 V-28" class="line" stroke="#F3A6A6" stroke-width="2"/>
+      <path d="M-23 18 V28 M23 18 V28" class="line" stroke="#F3A6A6" stroke-width="2"/>
+      <path d="M-23 0 H23" class="line" stroke="#52615D" stroke-width="1.5" stroke-dasharray="3 4"/>
+    </g>
+    <text x="95" y="108" text-anchor="middle" class="body">Átomos neutros</text>
+    <text x="95" y="132" text-anchor="middle" class="small">Átomos individuais</text>
+  </g>
+</svg>

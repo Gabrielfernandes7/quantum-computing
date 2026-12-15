@@ -1,0 +1,110 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Estados quânticos e medição</title>
+  <desc id="desc">Representação de um qubit como vetor de amplitudes complexas, normalização, regra de Born, probabilidades de medição e colapso para os estados da base.</desc>
+
+  <defs>
+    <style>
+      .t{font-family:Inter,'Segoe UI',Arial,sans-serif}
+      .math{font-family:'Cambria Math','Times New Roman',serif}
+      .cream{fill:#FFF3D6}.muted{fill:#A7B1B8}
+      .teal{fill:#4EC8B7}.gold{fill:#F6D36B}.coral{fill:#F3A6A6}
+      .card{fill:#141A20;stroke:#33434B;stroke-width:1.5}
+      .inner{fill:#10161B;stroke:#35434B;stroke-width:1.2}
+      .label{font-size:14px;font-weight:800;letter-spacing:2px}
+      .heading{font-size:25px;font-weight:750}
+      .body{font-size:17px}.small{font-size:14px}
+      .line{stroke:#35434B;stroke-width:1.2}
+    </style>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#253039" opacity=".35"/>
+    </pattern>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#4EC8B7"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#F6D36B"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="1100" fill="#0B0B0F"/>
+  <rect width="1600" height="1100" fill="url(#grid)"/>
+
+  <g class="t">
+    <text x="64" y="62" class="teal label">QUANTUM COMPUTING · ESTADOS E MEDIÇÃO</text>
+    <text x="64" y="132" class="cream" font-size="55" font-weight="800">Informação <tspan class="teal">quântica.</tspan></text>
+    <text x="66" y="178" class="muted" font-size="19">Amplitudes complexas, normalização e probabilidades de medição.</text>
+    <path d="M64 218H1536" class="line"/>
+  </g>
+
+  <!-- State vector -->
+  <g class="t">
+    <rect x="64" y="252" width="710" height="300" rx="22" class="card"/>
+    <text x="96" y="296" class="teal label">01 · ESTADO QUÂNTICO</text>
+    <text x="96" y="336" class="cream heading">Vetor de amplitudes complexas</text>
+    <text x="96" y="373" class="muted body">Um estado precisa ter norma euclidiana igual a 1.</text>
+
+    <rect x="96" y="400" width="646" height="112" rx="15" class="inner"/>
+    <text x="124" y="465" class="cream math" font-size="28">|ψ⟩ = α|0⟩ + β|1⟩</text>
+    <text x="450" y="461" class="teal math" font-size="24">|α|² + |β|² = 1</text>
+
+    <text x="96" y="533" class="muted small">As amplitudes são números complexos; seus módulos ao quadrado são probabilidades.</text>
+  </g>
+
+  <!-- Norm -->
+  <g class="t">
+    <rect x="820" y="252" width="716" height="300" rx="22" class="card"/>
+    <text x="852" y="296" class="gold label">02 · NORMALIZAÇÃO</text>
+    <text x="852" y="336" class="cream heading">Norma do vetor</text>
+    <rect x="852" y="365" width="652" height="93" rx="15" class="inner"/>
+    <text x="1178" y="421" class="gold math" font-size="31" text-anchor="middle">‖v‖ = √(Σₖ |αₖ|²) = 1</text>
+    <text x="852" y="493" class="cream body">Para o exemplo deste capítulo:</text>
+    <text x="852" y="530" class="teal math" font-size="27">|ψ⟩ = (1+2i)/3 |0⟩ − 2/3 |1⟩</text>
+  </g>
+
+  <!-- Example and bra -->
+  <g class="t">
+    <rect x="64" y="588" width="710" height="242" rx="22" class="card"/>
+    <text x="96" y="632" class="teal label">03 · EXEMPLO NUMÉRICO</text>
+    <text x="96" y="672" class="cream heading">O estado e seu bra</text>
+
+    <rect x="96" y="697" width="646" height="58" rx="13" class="inner"/>
+    <text x="118" y="734" class="cream math" font-size="24">|ψ⟩ = ((1+2i)/3, −2/3)ᵀ</text>
+
+    <text x="96" y="794" class="gold math" font-size="25">⟨ψ| = ((1−2i)/3, −2/3)</text>
+    <text x="468" y="794" class="muted small">Conjugação complexa + transposição</text>
+
+    <rect x="820" y="588" width="716" height="242" rx="22" class="card"/>
+    <text x="852" y="632" class="gold label">LEMBRETE MATEMÁTICO</text>
+    <text x="852" y="672" class="cream heading">Módulo ao quadrado</text>
+    <rect x="852" y="697" width="652" height="82" rx="14" class="inner"/>
+    <text x="1178" y="749" class="gold math" font-size="34" text-anchor="middle">|a + bi|² = a² + b²</text>
+    <text x="852" y="808" class="muted small">A parte imaginária também contribui para a probabilidade.</text>
+  </g>
+
+  <!-- Born rule -->
+  <g class="t">
+    <rect x="64" y="866" width="1472" height="190" rx="22" class="card"/>
+    <text x="96" y="908" class="teal label">04 · MEDIÇÃO PADRÃO · REGRA DE BORN</text>
+    <text x="96" y="948" class="cream heading">A probabilidade é o módulo ao quadrado da amplitude</text>
+
+    <text x="112" y="1000" class="cream body">Resultado 0</text>
+    <rect x="290" y="973" width="430" height="28" rx="8" fill="#263038"/>
+    <rect x="290" y="973" width="239" height="28" rx="8" fill="#4EC8B7"/>
+    <text x="744" y="997" class="teal math" font-size="23">P(0) = 5/9</text>
+
+    <text x="842" y="1000" class="cream body">Resultado 1</text>
+    <rect x="1018" y="973" width="300" height="28" rx="8" fill="#263038"/>
+    <rect x="1018" y="973" width="133" height="28" rx="8" fill="#F6D36B"/>
+    <text x="1342" y="997" class="gold math" font-size="23">P(1) = 4/9</text>
+
+    <text x="96" y="1034" class="muted small">5/9 + 4/9 = 1 · As probabilidades somam 1.</text>
+  </g>
+
+  <!-- Measurement collapse footer -->
+  <g class="t">
+    <rect x="64" y="1070" width="1472" height="1" fill="#35434B"/>
+    <text x="64" y="1091" class="muted small">AO MEDIR, O SISTEMA RETORNA UM RESULTADO CLÁSSICO.</text>
+    <text x="1536" y="1091" class="teal small" text-anchor="end">RESULTADO 0 → |0⟩  ·  RESULTADO 1 → |1⟩</text>
+  </g>
+</svg>
